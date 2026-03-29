@@ -85,7 +85,7 @@ const submitForm = async () => {
     status.message = "";
 
     try {
-        const response = await fetch("http://localhost:5678/webhook/register", {
+        const response = await fetch("https://kochchakorn.app.n8n.cloud/webhook-test/data", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

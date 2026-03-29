@@ -43,7 +43,7 @@
                 <td>{{ item.id }}</td>
                 <td>{{ item.fullname }}</td>
                 <td>{{ item.department }}</td>
-                 <td>{{ item.tdate }}</td>
+                <td>{{ item.tdate }}</td>
               </tr>
             </tbody>
           </table>
@@ -69,7 +69,7 @@ const loading = ref(false)
 const fetchData = async () => {
   loading.value = true
   try {
-    const response = await fetch('http://localhost:5678/webhook/data')
+    const response = await fetch('https://kochchakorn.app.n8n.cloud/webhook-test/data')
     const data = await response.json()
     users.value = data
   } catch (error) {

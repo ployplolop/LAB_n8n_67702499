@@ -8,6 +8,16 @@ const routes = [
     component: HomeView
   },
   {
+    path: '/register',
+    name: 'register',
+    component: () => import('../views/Register.vue')
+  },
+  {
+    path: '/showdata',
+    name: 'showdata',
+    component: () => import('../views/Showdata.vue')
+  },
+  {
     path: '/about',
     name: 'about',
     // route level code-splitting
